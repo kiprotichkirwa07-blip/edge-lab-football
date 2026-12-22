@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="EdgeLab logo">
+  <rect width="128" height="128" rx="28" fill="#2ee59d"/>
+  <path d="M35 31h58v17H53v14h33v16H53v19h40v17H35V31z" fill="#07110d"/>
+  <path d="M96 24l16 16-16 16V24z" fill="#07110d" opacity=".7"/>
+</svg>
